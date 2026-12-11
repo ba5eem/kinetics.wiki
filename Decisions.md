@@ -23,6 +23,7 @@ Full text: [DECISIONS.md](https://github.com/ba5eem/kinetics/blob/claude/dreamy-
 | D-016 | P01-M01 walking-skeleton implementation choices | Proposed (P01-M01) |
 | D-017 | Docker-first: the app runs with Docker Compose | Approved (owner instruction: "this app should be using docker - please add that to your rules for this project") |
 | D-018 | P01-M02 multi-athlete telemetry choices | Proposed (P01-M02) |
+| D-019 | P01-M03 session control and replay choices | Proposed (P01-M03) |
 
 
 ---

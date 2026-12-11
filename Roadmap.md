@@ -6,7 +6,7 @@
 | Phase | Progress |
 |---|---|
 | [Phase 0 — Focused research](#phase-0--focused-research) | 1/1 |
-| [Phase 1 — Walking skeleton](#phase-1--walking-skeleton) | 1/4 |
+| [Phase 1 — Walking skeleton](#phase-1--walking-skeleton) | 2/4 |
 | [Phase 2 — Design research and approval](#phase-2--design-research-and-approval) | 0/3 |
 | [Phase 3 — Phantom hardware and simulation intelligence](#phase-3--phantom-hardware-and-simulation-intelligence) | 0/4 |
 | [Phase 4 — Production coaching dashboard (implements the approved design)](#phase-4--production-coaching-dashboard-implements-the-approved-design) | 0/3 |
@@ -39,8 +39,8 @@
 | | Milestone | Status | Owner approval |
 |---|---|---|---|
 | ✅ | **P01-M01** — First live athlete | Approved and completed | Owner, 2026-12-11 |
-| 🟡 | **P01-M02** — Multi-athlete telemetry | Awaiting owner approval | Pending |
-| ⬜ | **P01-M03** — First recorded replay | Not started | — |
+| ✅ | **P01-M02** — Multi-athlete telemetry | Approved and completed | Owner, 2026-12-11 |
+| 🟡 | **P01-M03** — First recorded replay | Awaiting owner approval | Pending |
 | ⬜ | **P01-M04** — Early iPhone proof of concept | Not started | — |
 
 <details><summary>Requirements</summary>
