@@ -3,21 +3,42 @@
 
 _Last updated: 2026-12-11_
 
-## Owner approval pending: **YES** — P04-M02 (Field interactions) is built and tested, and awaits the owner's approval. Do not start P04-M03 until the owner approves.
+## Owner approval pending: **YES** — P04-M03 (Visual and accessibility review) is done and awaits the owner's approval. Do not start the next milestone until the owner approves.
 
 ## Milestones
-- **INIT, P00-M01, P01-M01–M04, P02-M01–M03, P03-M01–M04, P04-M01:** approved and completed (owner, 2026-12-11).
+- **INIT, P00-M01, P01-M01–M04, P02-M01–M03, P03-M01–M04, P04-M01, P04-M02:** approved and completed (owner, 2026-12-11).
   - For P01-M04 the owner deferred the physical iPhone test; it has **not** been done.
   - P02-M03 (D-023, `docs/design/live-session.md`) is the design approval that production UI (P04) builds on; P04-M01 (D-028) added the approved additions in `docs/design/live-coaching.md` §9.
 - **Direction D design** (D-013, D-014): approved. **Product name:** Kinetics by Cyclebyte (D-015). **Docker-first rule** (D-017).
 - **Coming-soon public page** (D-021): `website/`. The owner's Azure workflow is **not in the repository yet**.
-- **P04-M02 — Field interactions:** authorized 2026-12-11 ("Approved. Continue", after the P04-M01 report recommended P04-M02). Status: **Awaiting owner approval** (D-029, Proposed).
+- **P04-M02 — Field interactions:** approved 2026-12-11 ("Approved, continue"), with the design additions in `docs/design/field-interactions.md` §8 (D-029, Accepted).
+- **P04-M03 — Visual and accessibility review:** authorized 2026-12-11 ("Approved, continue", after the P04-M02 report recommended P04-M03). Status: **Awaiting owner approval** (D-030, Proposed).
 
 ## Exact next task
-- Wait for the owner's decision on P04-M02, including the design additions in `docs/design/field-interactions.md` §8.
-- If revisions are asked for, make them inside P04-M02. If approved: mark P04-M02 approved in ROADMAP.md, D-029 Accepted, and start **P04-M03 (Visual and accessibility review)** only if the owner authorizes it.
+- Wait for the owner's decision on P04-M03, including the changes in `docs/design/review-p04-m03.md` §4 and the proposed (not built) portrait field for phones.
+- If revisions are asked for, make them inside P04-M03. If approved: mark P04-M03 approved (ROADMAP.md, D-030 Accepted, review status line); Release checkpoint B needs P05–P06, so the next milestone would be **P05-M01 (Foundational metrics)**, only if the owner authorizes it.
 
-## P04-M02 — what was produced (D-029, `docs/design/field-interactions.md`)
+## P04-M03 — what was produced (D-030, `docs/design/review-p04-m03.md`)
+- Review of every coaching screen (live view in three themes and several states, device data, replay, Lab, start page) at 1440 × 900, 1366 × 768, 1194 × 834, 834 × 1194 and 390 × 844.
+- `e2e/tests/a11y.spec.ts` (kept in the suite): axe-core 4.14 (WCAG 2.0/2.1/2.2 A and AA plus best practices) with zero violations; 44 px targets on touch form factors; no sideways page scroll; no animations with reduced motion; radio-group keyboard behaviour; phone tap selection. `REVIEW_OUT=<dir>` writes 65 screenshots and a JSON report.
+- 13 confirmed problems fixed: 36 px option buttons and other small targets → 44 px; roster rows 44 px on touch screens; tap selects the nearest athlete within 22 px (phone markers were ~19 px); zoom and pinch anchoring wrong when the field is letterboxed; faded stale values below 4.5:1; roster button name not matching its visible text; `ol role=log`; keyboard-unreachable scrolling tables; phone pages scrolling sideways (comparison table, positioned screen-reader text, grid column); replay ±5 s names; 26 tab stops in the option groups (now one per group, arrows choose).
+- Screenshots: `docs/screenshots/p04-m03-*.webp` (Docker stack, 28-athlete scrimmage, deviceScaleFactor 2).
+
+## P04-M03 test results (2026-12-11, this cloud container)
+- `pnpm lint`, `pnpm typecheck`: passed.
+- `pnpm test`: 380 passed (field 18, telemetry 15, web 179, server 45, simulator 123); no unit tests changed.
+- `pnpm test:e2e`: 24 passed (the 22 earlier tests and the 2 new `a11y.spec.ts` tests).
+- Docker Compose: web image rebuilt (temporary Dockerfile copy with the sandbox proxy CA; committed Dockerfiles unchanged); postgres, server and web healthy; `docker compose run --rm simulator --scenario scrimmage --profile watch-gnss-hr --hz 2` streamed 28 athletes; screenshots taken in Chromium against the web container; stack taken down.
+
+## P04-M03 limitations
+- Chromium only; no Safari, no real iPad or iPhone; no screen-reader pass (VoiceOver, NVDA, JAWS). Automated checks find only part of accessibility problems.
+- Outdoor readability judged by contrast ratios, not in sunlight. Synthetic data only.
+- Not reviewed: the P02 design previews (design record) and the developer publisher page.
+- On a phone the field is small (about 360 px for 126 yd) and the page is long; a portrait field is proposed, not built.
+
+## Record: P04-M02 (approved 2026-12-11, D-029)
+
+### P04-M02 — what was produced (D-029, `docs/design/field-interactions.md`)
 - **Pan and zoom** of the live field, 1×–6× (`apps/web/src/lib/field-view.ts`): mouse drag and Ctrl/⌘ + wheel, touch pinch and drag, keyboard on the focused field (arrows, + / −, 0, C), and a zoom row (−, level, +, Whole field, Fit shown/isolated, Centre on #n). Markers and labels keep their size on screen, so zoom separates athletes.
 - **Athlete selection:** click or tap (a drag never selects); `]` / `[` on the focused field, announced to screen readers; roster arrows as before.
 - **Position-group filtering:** Backs, Receivers, Offensive line, Defensive line, Linebackers, Defensive backs, Specialists (only groups present), plus single positions; others dimmed or hidden.
@@ -27,7 +48,7 @@ _Last updated: 2026-12-11_
 - **Accuracy indicators:** rings (selected or all) and a line under the field with the median, best and worst reported accuracy.
 - `docs/metrics.md`: `field.coverage.v0`, `spacing.*.v0`, display bands. `docs/telemetry-schema.md`: trajectory parameters.
 
-## P04-M02 test results (2026-12-11, this cloud container)
+### P04-M02 test results (2026-12-11, this cloud container)
 - `pnpm lint`, `pnpm typecheck`: passed.
 - `pnpm test`: 380 passed (field 18, telemetry 15, web 179, server 45, simulator 123). New: web `field-view.test.ts` (10: zoom limits and anchoring, pan, fit, keys, keyboard selection), `field-modes.test.ts` (bands, history runs with gaps and thinning, coverage, spacing, accuracy, availability), position groups, history merge from storage; server: `since` and `stepMs`.
 - `pnpm test:e2e`: 22 passed. New `field.spec.ts` (2 tests): heart-rate mode disabled with its reason on devices without HR; zoom and pan by buttons, mouse drag, Ctrl + wheel; touch pinch and drag; keyboard zoom, pan and `[ ]` selection with announcement; tap selection; position group (Defensive backs); others hidden; isolation; 1-minute history; speed bands and labels; coverage; spacing per team with accuracy; accuracy summary; fallback when the athletes stop; heart-rate mode with HR devices and the SIMULATED note; history loaded from storage on open.
@@ -36,7 +57,7 @@ _Last updated: 2026-12-11_
 - Screenshots: `docs/screenshots/p04-m02-field-*.webp` (from the Docker stack).
 - Spacing leaves out athletes on the sideline or in the team area (found while checking the Docker screenshots: substitutes at the sideline made the offense look 36 yd wide).
 
-## P04-M02 limitations
+### P04-M02 limitations
 - Chromium only. Touch gestures tested with synthesised pointer events and Playwright taps, not a real iPad or iPhone; no Safari.
 - Synthetic data only; accuracy values come from simulated device profiles.
 - Coverage is not accuracy-gated yet; spacing uses the latest positions and is only as good as their accuracy (shown with it).
@@ -44,7 +65,7 @@ _Last updated: 2026-12-11_
 - The simulated watch-class positions jump by metres between samples, so long histories of a whole team become a tangle; filters, isolation and short windows keep it readable. The simulator's noise model was not changed (P03).
 - History from storage loads once per page open; a long disconnection leaves a gap.
 
-## P04-M02 design additions that need owner approval (`docs/design/field-interactions.md` §8)
+### P04-M02 design additions that need owner approval (`docs/design/field-interactions.md` §8)
 Zoom row and gesture hint; Mode row with struck-through unavailable modes and the "Not available now" line; movement history control (replaces trails); band colours, widths and legend; coverage squares; spacing outline, brackets and summary; position groups and Others dimmed/hidden; Isolate buttons and the isolation note; the accuracy line.
 
 ## Carried over

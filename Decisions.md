@@ -33,7 +33,8 @@ Full text: [DECISIONS.md](https://github.com/ba5eem/kinetics/blob/claude/dreamy-
 | D-026 | P03-M03 synthetic physiology | Accepted (owner approved P03-M03, 2026-12-11) |
 | D-027 | P03-M04 Simulation Lab | Accepted (owner approved P03-M04 on 2026-12-11) |
 | D-028 | P04-M01 live coaching view | Accepted (owner approved P04-M01 on 2026-12-11, "Approved. Continue", in reply to the milestone report that asked for approval of the design additions in `docs/design/live-coaching.md` §9) |
-| D-029 | P04-M02 field interactions | Proposed (awaiting owner approval of P04-M02, including the design additions in `docs/design/field-interactions.md` §8) |
+| D-029 | P04-M02 field interactions | Accepted (owner approved P04-M02 on 2026-12-11, "Approved, continue", in reply to the milestone report that asked for approval of the design additions in `docs/design/field-interactions.md` §8) |
+| D-030 | P04-M03 visual and accessibility review | Proposed (awaiting owner approval of P04-M03, including the changes in `docs/design/review-p04-m03.md` §4) |
 
 
 ---
