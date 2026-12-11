@@ -9,8 +9,8 @@ Initial focus: American high school football. The architecture is designed to su
 
 | | |
 |---|---|
-| Milestones completed | **5 of 61** |
-| Current milestone | 🟡 **P01-M04 — Early iPhone proof of concept**: Awaiting owner approval |
+| Milestones completed | **6 of 61** |
+| Current milestone | none |
 | Next milestone | ⬜ P02-M01 — Visual research (needs owner authorization) |
 | Last updated | 2026-12-11 |
 

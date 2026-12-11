@@ -24,7 +24,8 @@ Full text: [DECISIONS.md](https://github.com/ba5eem/kinetics/blob/claude/dreamy-
 | D-017 | Docker-first: the app runs with Docker Compose | Approved (owner instruction: "this app should be using docker - please add that to your rules for this project") |
 | D-018 | P01-M02 multi-athlete telemetry choices | Accepted with P01-M02 (owner approved the milestone 2026-12-11) |
 | D-019 | P01-M03 session control and replay choices | Accepted with P01-M03 (owner approved the milestone 2026-12-11) |
-| D-020 | P01-M04 phone publisher, developer test sessions and local HTTPS | Proposed (P01-M04) |
+| D-020 | P01-M04 phone publisher, developer test sessions and local HTTPS | Accepted with P01-M04 (owner approved the milestone 2026-12-11) |
+| D-021 | Interim "coming soon" public page | Approved (owner instruction: "i updated a action to deploy to azure, can you simple landing page like coming soon and some small marketing for it") |
 
 
 ---
