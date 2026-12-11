@@ -8,7 +8,7 @@
 | [Phase 0 — Focused research](#phase-0--focused-research) | 1/1 |
 | [Phase 1 — Walking skeleton](#phase-1--walking-skeleton) | 4/4 |
 | [Phase 2 — Design research and approval](#phase-2--design-research-and-approval) | 3/3 |
-| [Phase 3 — Phantom hardware and simulation intelligence](#phase-3--phantom-hardware-and-simulation-intelligence) | 0/4 |
+| [Phase 3 — Phantom hardware and simulation intelligence](#phase-3--phantom-hardware-and-simulation-intelligence) | 1/4 |
 | [Phase 4 — Production coaching dashboard (implements the approved design)](#phase-4--production-coaching-dashboard-implements-the-approved-design) | 0/3 |
 | [Phase 5 — Sports performance intelligence](#phase-5--sports-performance-intelligence) | 0/4 |
 | [Phase 6 — Tactical intelligence](#phase-6--tactical-intelligence) | 0/4 |
@@ -74,8 +74,8 @@
 
 | | Milestone | Status | Owner approval |
 |---|---|---|---|
-| 🟡 | **P03-M01** — Deterministic phantom devices | Awaiting owner approval | Pending |
-| ⬜ | **P03-M02** — Realistic American football movement | Not started | — |
+| ✅ | **P03-M01** — Deterministic phantom devices | Approved and completed | Owner, 2026-12-11 |
+| 🟡 | **P03-M02** — Realistic American football movement | Awaiting owner approval | Pending |
 | ⬜ | **P03-M03** — Synthetic physiology | Not started | — |
 | ⬜ | **P03-M04** — Simulation Lab | Not started | — |
 
