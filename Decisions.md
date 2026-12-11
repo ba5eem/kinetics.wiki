@@ -31,7 +31,8 @@ Full text: [DECISIONS.md](https://github.com/ba5eem/kinetics/blob/claude/dreamy-
 | D-024 | P03-M01 deterministic phantom device model | Accepted (owner approved P03-M01, 2026-12-11) |
 | D-025 | P03-M02 synthetic football movement model | Accepted (owner approved P03-M02, 2026-12-11) |
 | D-026 | P03-M03 synthetic physiology | Accepted (owner approved P03-M03, 2026-12-11) |
-| D-027 | P03-M04 Simulation Lab | Proposed (awaiting owner approval of P03-M04) |
+| D-027 | P03-M04 Simulation Lab | Accepted (owner approved P03-M04 on 2026-12-11) |
+| D-028 | P04-M01 live coaching view | Proposed (awaiting owner approval of P04-M01, including the design additions in `docs/design/live-coaching.md` §9) |
 
 
 ---
