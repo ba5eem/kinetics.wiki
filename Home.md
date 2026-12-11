@@ -9,9 +9,9 @@ Initial focus: American high school football. The architecture is designed to su
 
 | | |
 |---|---|
-| Milestones completed | **7 of 61** |
-| Current milestone | 🟡 **P02-M02 — Three functional design concepts**: Awaiting owner approval |
-| Next milestone | ⬜ P02-M03 — Design refinement (needs owner authorization) |
+| Milestones completed | **8 of 61** |
+| Current milestone | 🟡 **P02-M03 — Design refinement**: Awaiting owner approval |
+| Next milestone | ⬜ P03-M01 — Deterministic phantom devices (needs owner authorization) |
 | Last updated | 2026-12-11 |
 
 Every milestone ends with a report and waits for the owner's explicit approval before the next one starts.

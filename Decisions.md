@@ -26,7 +26,8 @@ Full text: [DECISIONS.md](https://github.com/ba5eem/kinetics/blob/claude/dreamy-
 | D-019 | P01-M03 session control and replay choices | Accepted with P01-M03 (owner approved the milestone 2026-12-11) |
 | D-020 | P01-M04 phone publisher, developer test sessions and local HTTPS | Accepted with P01-M04 (owner approved the milestone 2026-12-11) |
 | D-021 | Interim "coming soon" public page | Approved (owner instruction: "i updated a action to deploy to azure, can you simple landing page like coming soon and some small marketing for it") |
-| D-022 | P02-M02 design concept previews | Proposed (awaiting the owner's selection) |
+| D-022 | P02-M02 design concept previews | Accepted with P02-M02 (owner approved 2026-12-11 and selected **A + B**: Concept A's layout with Concept B's rich field, large markers and optional trails) |
+| D-023 | P02-M03 refined live-session design (A + B) | Proposed (awaiting owner approval) |
 
 
 ---
