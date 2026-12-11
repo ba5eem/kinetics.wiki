@@ -111,14 +111,13 @@
 | | Milestone | Status | Owner approval |
 |---|---|---|---|
 | ✅ | **P05-M01** — Foundational metrics | Approved and completed | Owner, 2026-12-11 |
-| 🔵 | **P05-M02** — Individual athlete analysis | In progress | Authorized by owner, 2026-12-11 |
+| 🟡 | **P05-M02** — Individual athlete analysis | Awaiting owner approval | Authorized by owner, 2026-12-11 |
 | ⬜ | **P05-M03** — Team analytics | Not started | — |
 | ⬜ | **P05-M04** — Explainable coaching observations | Not started | — |
 
 <details><summary>Requirements</summary>
 
 - **P05-M01 — Foundational metrics:** Research and implement defensible versions of distance, maximum speed, average speed, moving time, rest time, sprint count, sprint duration, sprint distance, high-speed running, heart rate statistics, heart rate zones, heart rate recovery, training workload. Investigate acceleration, deceleration and change of direction before implementing them. Maintain `docs/metrics.md`. Account for GPS noise, stationary drift, irregular sampling and missing information. Every metric has documented formulas and automated tests.
-- **P05-M02 — Individual athlete analysis:** Performance timelines, session comparisons, drill comparisons, sprint comparisons, personal records, recovery measurements, historical trends, position-specific performance. Avoid misleading comparisons between different sensors or training conditions.
 - **P05-M03 — Team analytics:** Team workload, position-group comparisons, drill intensity, participation, performance distributions, session comparisons, development trends. Expose sample sizes, uncertainty and missing information.
 - **P05-M04 — Explainable coaching observations:** Deterministic observations (e.g. declining sprint speed across comparable repetitions, insufficient sensor data). Show supporting measurements. No invented causes, no diagnoses, no generative AI requirement.
 
