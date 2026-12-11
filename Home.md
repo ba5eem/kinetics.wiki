@@ -9,9 +9,9 @@ Initial focus: American high school football. The architecture is designed to su
 
 | | |
 |---|---|
-| Milestones completed | **10 of 61** |
-| Current milestone | 🟡 **P03-M02 — Realistic American football movement**: Awaiting owner approval |
-| Next milestone | ⬜ P03-M03 — Synthetic physiology (needs owner authorization) |
+| Milestones completed | **11 of 61** |
+| Current milestone | 🟡 **P03-M03 — Synthetic physiology**: Awaiting owner approval |
+| Next milestone | ⬜ P03-M04 — Simulation Lab (needs owner authorization) |
 | Last updated | 2026-12-11 |
 
 Every milestone ends with a report and waits for the owner's explicit approval before the next one starts.
