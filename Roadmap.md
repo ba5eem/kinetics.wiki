@@ -58,7 +58,7 @@
 
 | | Milestone | Status | Owner approval |
 |---|---|---|---|
-| ⬜ | **P02-M01** — Visual research | Not started | — |
+| 🟡 | **P02-M01** — Visual research | Awaiting owner approval | Pending |
 | ⬜ | **P02-M02** — Three functional design concepts | Not started | — |
 | ⬜ | **P02-M03** — Design refinement | Not started | — |
 
