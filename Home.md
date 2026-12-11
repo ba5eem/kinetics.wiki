@@ -9,9 +9,9 @@ Initial focus: American high school football. The architecture is designed to su
 
 | | |
 |---|---|
-| Milestones completed | **2 of 61** |
-| Current milestone | 🟡 **P01-M01 — First live athlete**: Awaiting owner approval |
-| Next milestone | ⬜ P01-M02 — Multi-athlete telemetry (needs owner authorization) |
+| Milestones completed | **3 of 61** |
+| Current milestone | 🟡 **P01-M02 — Multi-athlete telemetry**: Awaiting owner approval |
+| Next milestone | ⬜ P01-M03 — First recorded replay (needs owner authorization) |
 | Last updated | 2026-12-11 |
 
 Every milestone ends with a report and waits for the owner's explicit approval before the next one starts.
