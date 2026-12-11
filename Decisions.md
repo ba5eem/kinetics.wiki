@@ -30,7 +30,8 @@ Full text: [DECISIONS.md](https://github.com/ba5eem/kinetics/blob/claude/dreamy-
 | D-023 | P02-M03 refined live-session design (A + B) | Accepted (owner approved P02-M03 on 2026-12-11, including the five differences from Direction D in live-session.md §10) |
 | D-024 | P03-M01 deterministic phantom device model | Accepted (owner approved P03-M01, 2026-12-11) |
 | D-025 | P03-M02 synthetic football movement model | Accepted (owner approved P03-M02, 2026-12-11) |
-| D-026 | P03-M03 synthetic physiology | Proposed (awaiting owner approval of P03-M03) |
+| D-026 | P03-M03 synthetic physiology | Accepted (owner approved P03-M03, 2026-12-11) |
+| D-027 | P03-M04 Simulation Lab | Proposed (awaiting owner approval of P03-M04) |
 
 
 ---
