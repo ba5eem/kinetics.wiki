@@ -27,7 +27,8 @@ Full text: [DECISIONS.md](https://github.com/ba5eem/kinetics/blob/claude/dreamy-
 | D-020 | P01-M04 phone publisher, developer test sessions and local HTTPS | Accepted with P01-M04 (owner approved the milestone 2026-12-11) |
 | D-021 | Interim "coming soon" public page | Approved (owner instruction: "i updated a action to deploy to azure, can you simple landing page like coming soon and some small marketing for it") |
 | D-022 | P02-M02 design concept previews | Accepted with P02-M02 (owner approved 2026-12-11 and selected **A + B**: Concept A's layout with Concept B's rich field, large markers and optional trails) |
-| D-023 | P02-M03 refined live-session design (A + B) | Proposed (awaiting owner approval) |
+| D-023 | P02-M03 refined live-session design (A + B) | Accepted (owner approved P02-M03 on 2026-12-11, including the five differences from Direction D in live-session.md §10) |
+| D-024 | P03-M01 deterministic phantom device model | Proposed (awaiting owner approval of P03-M01) |
 
 
 ---
