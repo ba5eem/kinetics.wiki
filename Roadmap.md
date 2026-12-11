@@ -9,7 +9,7 @@
 | [Phase 1 — Walking skeleton](#phase-1--walking-skeleton) | 4/4 |
 | [Phase 2 — Design research and approval](#phase-2--design-research-and-approval) | 3/3 |
 | [Phase 3 — Phantom hardware and simulation intelligence](#phase-3--phantom-hardware-and-simulation-intelligence) | 4/4 |
-| [Phase 4 — Production coaching dashboard (implements the approved design)](#phase-4--production-coaching-dashboard-implements-the-approved-design) | 2/3 |
+| [Phase 4 — Production coaching dashboard (implements the approved design)](#phase-4--production-coaching-dashboard-implements-the-approved-design) | 3/3 |
 | [Phase 5 — Sports performance intelligence](#phase-5--sports-performance-intelligence) | 0/4 |
 | [Phase 6 — Tactical intelligence](#phase-6--tactical-intelligence) | 0/4 |
 | [Phase 7 — Secure real-world team management](#phase-7--secure-real-world-team-management) | 0/4 |
@@ -94,7 +94,7 @@
 |---|---|---|---|
 | ✅ | **P04-M01** — Live coaching experience | Approved and completed | Owner, 2026-12-11 |
 | ✅ | **P04-M02** — Field interactions | Approved and completed | Owner, 2026-12-11 |
-| 🟡 | **P04-M03** — Visual and accessibility review | Awaiting owner approval | Pending |
+| ✅ | **P04-M03** — Visual and accessibility review | Approved and completed | Owner, 2026-12-11 |
 
 <details><summary>Requirements</summary>
 
@@ -110,7 +110,7 @@
 
 | | Milestone | Status | Owner approval |
 |---|---|---|---|
-| ⬜ | **P05-M01** — Foundational metrics | Not started | — |
+| 🟡 | **P05-M01** — Foundational metrics | Awaiting owner approval | Authorized by owner, 2026-12-11 |
 | ⬜ | **P05-M02** — Individual athlete analysis | Not started | — |
 | ⬜ | **P05-M03** — Team analytics | Not started | — |
 | ⬜ | **P05-M04** — Explainable coaching observations | Not started | — |

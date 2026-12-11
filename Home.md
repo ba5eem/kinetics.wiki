@@ -9,9 +9,9 @@ Initial focus: American high school football. The architecture is designed to su
 
 | | |
 |---|---|
-| Milestones completed | **15 of 61** |
-| Current milestone | 🟡 **P04-M03 — Visual and accessibility review**: Awaiting owner approval |
-| Next milestone | ⬜ P05-M01 — Foundational metrics (needs owner authorization) |
+| Milestones completed | **16 of 61** |
+| Current milestone | 🟡 **P05-M01 — Foundational metrics**: Awaiting owner approval |
+| Next milestone | ⬜ P05-M02 — Individual athlete analysis (needs owner authorization) |
 | Last updated | 2026-12-11 |
 
 Every milestone ends with a report and waits for the owner's explicit approval before the next one starts.
