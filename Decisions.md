@@ -43,7 +43,7 @@ Full text: [DECISIONS.md](https://github.com/ba5eem/kinetics/blob/claude/dreamy-
 | D-036 | P05-M04 explainable coaching observations | Accepted (owner approved P05-M04, 2026-12-12: "Approved, continue") |
 | D-037 | P06-M01 advanced replay | Accepted (owner approved P06-M01 with the design additions in `docs/design/replay.md` §6, 2026-12-12: "Approved, continue") |
 | D-038 | P06-M02 spatial analytics | Accepted (owner approved P06-M02 with the design additions in `docs/design/spatial.md` §5, 2026-12-12: "Approved. Continue") |
-| D-039 | P06-M03 digital playbook: shared play model and three design concepts | Proposed (awaiting the owner's choice of design direction; `docs/design/playbook-concepts.md`) |
+| D-039 | P06-M03 digital playbook: play model, design direction and editor | Direction chosen by the owner, 2026-12-12: "Go with your recommendation: whiteboard editor, card table, timeline lanes". The production editor built from it awaits the owner's approval with P06-M03. |
 
 
 ---

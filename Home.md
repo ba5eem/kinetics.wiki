@@ -10,7 +10,7 @@ Initial focus: American high school football. The architecture is designed to su
 | | |
 |---|---|
 | Milestones completed | **22 of 61** |
-| Current milestone | 🟡 **P06-M03 — Digital playbook**: Awaiting owner approval (design direction) |
+| Current milestone | 🟡 **P06-M03 — Digital playbook**: Awaiting owner approval |
 | Next milestone | ⬜ P06-M04 — Planned versus executed plays (needs owner authorization) |
 | Last updated | 2026-12-12 |
 

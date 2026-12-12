@@ -129,7 +129,7 @@
 |---|---|---|---|
 | ✅ | **P06-M01** — Advanced replay | Approved and completed | Owner, 2026-12-12 |
 | ✅ | **P06-M02** — Spatial analytics | Approved and completed | Owner, 2026-12-12 |
-| 🟡 | **P06-M03** — Digital playbook | Awaiting owner approval (design direction) | Authorized by owner, 2026-12-12 |
+| 🟡 | **P06-M03** — Digital playbook | Awaiting owner approval | Authorized by owner, 2026-12-12 |
 | ⬜ | **P06-M04** — Planned versus executed plays | Not started | — |
 
 <details><summary>Requirements</summary>
