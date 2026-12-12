@@ -45,6 +45,7 @@ Full text: [DECISIONS.md](https://github.com/ba5eem/kinetics/blob/claude/dreamy-
 | D-038 | P06-M02 spatial analytics | Accepted (owner approved P06-M02 with the design additions in `docs/design/spatial.md` §5, 2026-12-12: "Approved. Continue") |
 | D-039 | P06-M03 digital playbook: play model, design direction and editor | Accepted. Direction chosen by the owner, 2026-12-12: "Go with your recommendation: whiteboard editor, card table, timeline lanes"; the production editor approved with P06-M03, 2026-12-12: "approve, continue". |
 | D-040 | P06-M04 planned versus executed plays: alignment methods, reps and screens | Accepted. Approved by the owner with P06-M04, 2026-12-12: "Approved. Continue". |
+| D-041 | P07-M01 organizations, accounts, roles, device credentials and audit | Proposed, awaiting owner approval with P07-M01. Details: `docs/security.md`, `docs/privacy-law.md`, `docs/design/accounts.md`. |
 
 
 ---
