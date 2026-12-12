@@ -46,7 +46,7 @@ Full text: [DECISIONS.md](https://github.com/ba5eem/kinetics/blob/claude/dreamy-
 | D-039 | P06-M03 digital playbook: play model, design direction and editor | Accepted. Direction chosen by the owner, 2026-12-12: "Go with your recommendation: whiteboard editor, card table, timeline lanes"; the production editor approved with P06-M03, 2026-12-12: "approve, continue". |
 | D-040 | P06-M04 planned versus executed plays: alignment methods, reps and screens | Accepted. Approved by the owner with P06-M04, 2026-12-12: "Approved. Continue". |
 | D-041 | P07-M01 organizations, accounts, roles, device credentials and audit | Accepted. Approved by the owner with P07-M01, 2026-12-12: "Approved. Continue". Details: `docs/security.md`, `docs/privacy-law.md`, `docs/design/accounts.md`. |
-| D-042 | P07-M02 teams, seasons, rosters and session records | Proposed (submitted with P07-M02 for the owner's approval). Details: `docs/teams.md`, `docs/design/teams.md`. |
+| D-042 | P07-M02 teams, seasons, rosters and session records | Accepted. Approved by the owner with P07-M02, 2026-12-12: "Approved. Continue". Details: `docs/teams.md`, `docs/design/teams.md`. |
 
 
 ---
