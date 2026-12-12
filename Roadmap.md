@@ -113,7 +113,7 @@
 | ✅ | **P05-M01** — Foundational metrics | Approved and completed | Owner, 2026-12-11 |
 | ✅ | **P05-M02** — Individual athlete analysis | Approved and completed | Owner, 2026-12-12 |
 | ✅ | **P05-M03** — Team analytics | Approved and completed | Owner, 2026-12-12 |
-| 🔵 | **P05-M04** — Explainable coaching observations | In progress | Authorized by owner, 2026-12-12 |
+| 🟡 | **P05-M04** — Explainable coaching observations | Awaiting owner approval | Authorized by owner, 2026-12-12 |
 
 <details><summary>Requirements</summary>
 
