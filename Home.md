@@ -10,7 +10,7 @@ Initial focus: American high school football. The architecture is designed to su
 | | |
 |---|---|
 | Milestones completed | **18 of 61** |
-| Current milestone | 🔵 **P05-M03 — Team analytics**: In progress |
+| Current milestone | 🟡 **P05-M03 — Team analytics**: Awaiting owner approval |
 | Next milestone | ⬜ P05-M04 — Explainable coaching observations (needs owner authorization) |
 | Last updated | 2026-12-12 |
 
