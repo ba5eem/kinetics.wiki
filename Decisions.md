@@ -41,6 +41,7 @@ Full text: [DECISIONS.md](https://github.com/ba5eem/kinetics/blob/claude/dreamy-
 | D-034 | Live view: resizable field, one toolbar, one information panel, hover explanations | Accepted (owner instruction, 2026-12-12: "I agree: 1. Resizable field … 2. Cleaner area below the field … 3. Hover explanations …"). Recorded as revision 3 of P05-M02, which is still awaiting approval. |
 | D-035 | P05-M03 team analytics | Accepted (owner approved P05-M03, 2026-12-12: "Approved, continue") |
 | D-036 | P05-M04 explainable coaching observations | Accepted (owner approved P05-M04, 2026-12-12: "Approved, continue") |
+| D-037 | P06-M01 advanced replay | Proposed (awaiting owner approval of P06-M01, with the design additions in `docs/design/replay.md` §6) |
 
 
 ---

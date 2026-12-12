@@ -127,7 +127,7 @@
 
 | | Milestone | Status | Owner approval |
 |---|---|---|---|
-| 🔵 | **P06-M01** — Advanced replay | In progress | Authorized by owner, 2026-12-12 |
+| 🟡 | **P06-M01** — Advanced replay | Awaiting owner approval | Authorized by owner, 2026-12-12 |
 | ⬜ | **P06-M02** — Spatial analytics | Not started | — |
 | ⬜ | **P06-M03** — Digital playbook | Not started | — |
 | ⬜ | **P06-M04** — Planned versus executed plays | Not started | — |
