@@ -37,6 +37,7 @@ Full text: [DECISIONS.md](https://github.com/ba5eem/kinetics/blob/claude/dreamy-
 | D-030 | P04-M03 visual and accessibility review | Accepted (owner approved P04-M03 on 2026-12-11, "Approve, continue", in reply to the milestone report that asked for approval of the changes in `docs/design/review-p04-m03.md` §4) |
 | D-031 | P05-M01 foundational metrics | Accepted (owner approved P05-M01 on 2026-12-11, "Approved, continue", in reply to the milestone report) |
 | D-032 | P05-M02 individual athlete analysis | Proposed (awaiting owner approval of P05-M02) |
+| D-033 | Default ("Light") theme restyled: Node-inspired developer tool | Accepted (owner instruction, 2026-12-12: "Keep 'Dark' & 'Outdoor' change light to this", with the palette, typography and control rules given). It was given while P05-M02 was awaiting approval and is recorded as a revision of that milestone. |
 
 
 ---
