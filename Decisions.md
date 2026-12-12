@@ -38,6 +38,7 @@ Full text: [DECISIONS.md](https://github.com/ba5eem/kinetics/blob/claude/dreamy-
 | D-031 | P05-M01 foundational metrics | Accepted (owner approved P05-M01 on 2026-12-11, "Approved, continue", in reply to the milestone report) |
 | D-032 | P05-M02 individual athlete analysis | Proposed (awaiting owner approval of P05-M02) |
 | D-033 | Default ("Light") theme restyled: Node-inspired developer tool | Accepted (owner instruction, 2026-12-12: "Keep 'Dark' & 'Outdoor' change light to this", with the palette, typography and control rules given). It was given while P05-M02 was awaiting approval and is recorded as a revision of that milestone. |
+| D-034 | Live view: resizable field, one toolbar, one information panel, hover explanations | Accepted (owner instruction, 2026-12-12: "I agree: 1. Resizable field … 2. Cleaner area below the field … 3. Hover explanations …"). Recorded as revision 3 of P05-M02, which is still awaiting approval. |
 
 
 ---
