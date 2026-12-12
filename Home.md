@@ -9,9 +9,9 @@ Initial focus: American high school football. The architecture is designed to su
 
 | | |
 |---|---|
-| Milestones completed | **24 of 61** |
-| Current milestone | 🔵 **P07-M01 — Organizations and security**: In progress |
-| Next milestone | ⬜ P07-M02 — Teams and sessions (needs owner authorization) |
+| Milestones completed | **26 of 61** |
+| Current milestone | 🟡 **P07-M03 — Field configuration**: Awaiting owner approval |
+| Next milestone | ⬜ P07-M04 — Secure enrollment (needs owner authorization) |
 | Last updated | 2026-12-12 |
 
 Every milestone ends with a report and waits for the owner's explicit approval before the next one starts.
