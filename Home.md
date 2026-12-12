@@ -9,9 +9,9 @@ Initial focus: American high school football. The architecture is designed to su
 
 | | |
 |---|---|
-| Milestones completed | **19 of 61** |
-| Current milestone | 🟡 **P05-M04 — Explainable coaching observations**: Awaiting owner approval |
-| Next milestone | ⬜ P06-M01 — Advanced replay (needs owner authorization) |
+| Milestones completed | **20 of 61** |
+| Current milestone | 🔵 **P06-M01 — Advanced replay**: In progress |
+| Next milestone | ⬜ P06-M02 — Spatial analytics (needs owner authorization) |
 | Last updated | 2026-12-12 |
 
 Every milestone ends with a report and waits for the owner's explicit approval before the next one starts.

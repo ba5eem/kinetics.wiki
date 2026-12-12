@@ -10,7 +10,7 @@
 | [Phase 2 — Design research and approval](#phase-2--design-research-and-approval) | 3/3 |
 | [Phase 3 — Phantom hardware and simulation intelligence](#phase-3--phantom-hardware-and-simulation-intelligence) | 4/4 |
 | [Phase 4 — Production coaching dashboard (implements the approved design)](#phase-4--production-coaching-dashboard-implements-the-approved-design) | 3/3 |
-| [Phase 5 — Sports performance intelligence](#phase-5--sports-performance-intelligence) | 3/4 |
+| [Phase 5 — Sports performance intelligence](#phase-5--sports-performance-intelligence) | 4/4 |
 | [Phase 6 — Tactical intelligence](#phase-6--tactical-intelligence) | 0/4 |
 | [Phase 7 — Secure real-world team management](#phase-7--secure-real-world-team-management) | 0/4 |
 | [Phase 8 — Native iOS application and sensors (iOS only; no Android)](#phase-8--native-ios-application-and-sensors-ios-only-no-android) | 0/7 |
@@ -113,7 +113,7 @@
 | ✅ | **P05-M01** — Foundational metrics | Approved and completed | Owner, 2026-12-11 |
 | ✅ | **P05-M02** — Individual athlete analysis | Approved and completed | Owner, 2026-12-12 |
 | ✅ | **P05-M03** — Team analytics | Approved and completed | Owner, 2026-12-12 |
-| 🟡 | **P05-M04** — Explainable coaching observations | Awaiting owner approval | Authorized by owner, 2026-12-12 |
+| ✅ | **P05-M04** — Explainable coaching observations | Approved and completed | Owner, 2026-12-12 |
 
 <details><summary>Requirements</summary>
 
@@ -127,7 +127,7 @@
 
 | | Milestone | Status | Owner approval |
 |---|---|---|---|
-| ⬜ | **P06-M01** — Advanced replay | Not started | — |
+| 🔵 | **P06-M01** — Advanced replay | In progress | Authorized by owner, 2026-12-12 |
 | ⬜ | **P06-M02** — Spatial analytics | Not started | — |
 | ⬜ | **P06-M03** — Digital playbook | Not started | — |
 | ⬜ | **P06-M04** — Planned versus executed plays | Not started | — |
