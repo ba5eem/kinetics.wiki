@@ -10,7 +10,7 @@ Initial focus: American high school football. The architecture is designed to su
 | | |
 |---|---|
 | Milestones completed | **31 of 61** |
-| Current milestone | 🔵 **P08-M04 — Offline synchronization**: In progress |
+| Current milestone | 🟡 **P08-M04 — Offline synchronization**: Awaiting owner approval |
 | Next milestone | ⬜ P08-M05 — Bluetooth sensor integration (needs owner authorization) |
 | Last updated | 2026-12-13 |
 
