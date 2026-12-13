@@ -163,7 +163,7 @@
 
 | | Milestone | Status | Owner approval |
 |---|---|---|---|
-| 🔵 | **P08-M01** — iOS architecture | In progress | Authorized by owner, 2026-12-13 |
+| 🟡 | **P08-M01** — iOS architecture | Awaiting owner approval | Authorized by owner, 2026-12-13 |
 | ⬜ | **P08-M02** — iOS application design | Not started | — |
 | ⬜ | **P08-M03** — Native telemetry recording | Not started | — |
 | ⬜ | **P08-M04** — Offline synchronization | Not started | — |
