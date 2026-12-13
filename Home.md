@@ -9,9 +9,9 @@ Initial focus: American high school football. The architecture is designed to su
 
 | | |
 |---|---|
-| Milestones completed | **32 of 61** |
-| Current milestone | 🟡 **P08-M05 — Bluetooth sensor integration**: Awaiting owner approval |
-| Next milestone | ⬜ P08-M06 — Affordable hardware research (needs owner authorization) |
+| Milestones completed | **33 of 61** |
+| Current milestone | 🔵 **P08-M06 — Affordable hardware research**: In progress |
+| Next milestone | ⬜ P08-M07 — Apple Watch integration (needs owner authorization) |
 | Last updated | 2026-12-13 |
 
 Every milestone ends with a report and waits for the owner's explicit approval before the next one starts.
