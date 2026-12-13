@@ -169,7 +169,7 @@
 | ✅ | **P08-M04** — Offline synchronization | Approved and completed | Owner, 2026-12-13 |
 | ✅ | **P08-M05** — Bluetooth sensor integration | Approved and completed | Owner, 2026-12-13 |
 | ✅ | **P08-M06** — Affordable hardware research | Approved and completed | Owner, 2026-12-13 |
-| 🔵 | **P08-M07** — Apple Watch integration | In progress | Authorized by owner, 2026-12-13 |
+| 🟡 | **P08-M07** — Apple Watch integration | Awaiting owner approval | Authorized by owner, 2026-12-13 |
 
 <details><summary>Requirements</summary>
 
