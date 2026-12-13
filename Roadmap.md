@@ -165,7 +165,7 @@
 |---|---|---|---|
 | ✅ | **P08-M01** — iOS architecture | Approved and completed | Owner, 2026-12-13 |
 | ✅ | **P08-M02** — iOS application design | Approved and completed | Owner, 2026-12-13 |
-| 🔵 | **P08-M03** — Native telemetry recording | In progress | Authorized by owner, 2026-12-13 |
+| 🟡 | **P08-M03** — Native telemetry recording | Awaiting owner approval | Authorized by owner, 2026-12-13 |
 | ⬜ | **P08-M04** — Offline synchronization | Not started | — |
 | ⬜ | **P08-M05** — Bluetooth sensor integration | Not started | — |
 | ⬜ | **P08-M06** — Affordable hardware research | Not started | — |
