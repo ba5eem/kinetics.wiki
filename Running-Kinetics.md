@@ -24,4 +24,4 @@ Development without Docker, and the tests: see the [README](https://github.com/b
 
 
 ---
-_Generated from the repository (`claude/dreamy-brahmagupta-i1q8do`). Source of truth: [ROADMAP.md](https://github.com/ba5eem/kinetics/blob/claude/dreamy-brahmagupta-i1q8do/ROADMAP.md) · [NEXT.md](https://github.com/ba5eem/kinetics/blob/claude/dreamy-brahmagupta-i1q8do/NEXT.md) · [DECISIONS.md](https://github.com/ba5eem/kinetics/blob/claude/dreamy-brahmagupta-i1q8do/DECISIONS.md). Status as of 2026-12-12._
+_Generated from the repository (`claude/dreamy-brahmagupta-i1q8do`). Source of truth: [ROADMAP.md](https://github.com/ba5eem/kinetics/blob/claude/dreamy-brahmagupta-i1q8do/ROADMAP.md) · [NEXT.md](https://github.com/ba5eem/kinetics/blob/claude/dreamy-brahmagupta-i1q8do/NEXT.md) · [DECISIONS.md](https://github.com/ba5eem/kinetics/blob/claude/dreamy-brahmagupta-i1q8do/DECISIONS.md). Status as of 2026-12-13._

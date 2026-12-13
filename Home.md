@@ -9,10 +9,10 @@ Initial focus: American high school football. The architecture is designed to su
 
 | | |
 |---|---|
-| Milestones completed | **26 of 61** |
-| Current milestone | 🟡 **P07-M03 — Field configuration**: Awaiting owner approval |
-| Next milestone | ⬜ P07-M04 — Secure enrollment (needs owner authorization) |
-| Last updated | 2026-12-12 |
+| Milestones completed | **27 of 61** |
+| Current milestone | 🔵 **P07-M04 — Secure enrollment**: In progress |
+| Next milestone | ⬜ P08-M01 — iOS architecture (needs owner authorization) |
+| Last updated | 2026-12-13 |
 
 Every milestone ends with a report and waits for the owner's explicit approval before the next one starts.
 
@@ -34,4 +34,4 @@ Every milestone ends with a report and waits for the owner's explicit approval b
 
 
 ---
-_Generated from the repository (`claude/dreamy-brahmagupta-i1q8do`). Source of truth: [ROADMAP.md](https://github.com/ba5eem/kinetics/blob/claude/dreamy-brahmagupta-i1q8do/ROADMAP.md) · [NEXT.md](https://github.com/ba5eem/kinetics/blob/claude/dreamy-brahmagupta-i1q8do/NEXT.md) · [DECISIONS.md](https://github.com/ba5eem/kinetics/blob/claude/dreamy-brahmagupta-i1q8do/DECISIONS.md). Status as of 2026-12-12._
+_Generated from the repository (`claude/dreamy-brahmagupta-i1q8do`). Source of truth: [ROADMAP.md](https://github.com/ba5eem/kinetics/blob/claude/dreamy-brahmagupta-i1q8do/ROADMAP.md) · [NEXT.md](https://github.com/ba5eem/kinetics/blob/claude/dreamy-brahmagupta-i1q8do/NEXT.md) · [DECISIONS.md](https://github.com/ba5eem/kinetics/blob/claude/dreamy-brahmagupta-i1q8do/DECISIONS.md). Status as of 2026-12-13._

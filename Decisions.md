@@ -47,8 +47,8 @@ Full text: [DECISIONS.md](https://github.com/ba5eem/kinetics/blob/claude/dreamy-
 | D-040 | P06-M04 planned versus executed plays: alignment methods, reps and screens | Accepted. Approved by the owner with P06-M04, 2026-12-12: "Approved. Continue". |
 | D-041 | P07-M01 organizations, accounts, roles, device credentials and audit | Accepted. Approved by the owner with P07-M01, 2026-12-12: "Approved. Continue". Details: `docs/security.md`, `docs/privacy-law.md`, `docs/design/accounts.md`. |
 | D-042 | P07-M02 teams, seasons, rosters and session records | Accepted. Approved by the owner with P07-M02, 2026-12-12: "Approved. Continue". Details: `docs/teams.md`, `docs/design/teams.md`. |
-| D-043 | P07-M03 venues, fields and GPS-to-field calibration | Proposed, awaiting owner approval with P07-M03. Details: `docs/fields.md`, `docs/design/fields.md`. |
+| D-043 | P07-M03 venues, fields and GPS-to-field calibration | Accepted. Approved by the owner with P07-M03, 2026-12-13: "Approved, continue". Details: `docs/fields.md`, `docs/design/fields.md`. |
 
 
 ---
-_Generated from the repository (`claude/dreamy-brahmagupta-i1q8do`). Source of truth: [ROADMAP.md](https://github.com/ba5eem/kinetics/blob/claude/dreamy-brahmagupta-i1q8do/ROADMAP.md) · [NEXT.md](https://github.com/ba5eem/kinetics/blob/claude/dreamy-brahmagupta-i1q8do/NEXT.md) · [DECISIONS.md](https://github.com/ba5eem/kinetics/blob/claude/dreamy-brahmagupta-i1q8do/DECISIONS.md). Status as of 2026-12-12._
+_Generated from the repository (`claude/dreamy-brahmagupta-i1q8do`). Source of truth: [ROADMAP.md](https://github.com/ba5eem/kinetics/blob/claude/dreamy-brahmagupta-i1q8do/ROADMAP.md) · [NEXT.md](https://github.com/ba5eem/kinetics/blob/claude/dreamy-brahmagupta-i1q8do/NEXT.md) · [DECISIONS.md](https://github.com/ba5eem/kinetics/blob/claude/dreamy-brahmagupta-i1q8do/DECISIONS.md). Status as of 2026-12-13._

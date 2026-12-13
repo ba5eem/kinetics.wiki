@@ -15,4 +15,4 @@ These are static mockups with synthetic data. The working app's walking-skeleton
 
 
 ---
-_Generated from the repository (`claude/dreamy-brahmagupta-i1q8do`). Source of truth: [ROADMAP.md](https://github.com/ba5eem/kinetics/blob/claude/dreamy-brahmagupta-i1q8do/ROADMAP.md) · [NEXT.md](https://github.com/ba5eem/kinetics/blob/claude/dreamy-brahmagupta-i1q8do/NEXT.md) · [DECISIONS.md](https://github.com/ba5eem/kinetics/blob/claude/dreamy-brahmagupta-i1q8do/DECISIONS.md). Status as of 2026-12-12._
+_Generated from the repository (`claude/dreamy-brahmagupta-i1q8do`). Source of truth: [ROADMAP.md](https://github.com/ba5eem/kinetics/blob/claude/dreamy-brahmagupta-i1q8do/ROADMAP.md) · [NEXT.md](https://github.com/ba5eem/kinetics/blob/claude/dreamy-brahmagupta-i1q8do/NEXT.md) · [DECISIONS.md](https://github.com/ba5eem/kinetics/blob/claude/dreamy-brahmagupta-i1q8do/DECISIONS.md). Status as of 2026-12-13._

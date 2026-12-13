@@ -12,7 +12,7 @@
 | [Phase 4 — Production coaching dashboard (implements the approved design)](#phase-4--production-coaching-dashboard-implements-the-approved-design) | 3/3 |
 | [Phase 5 — Sports performance intelligence](#phase-5--sports-performance-intelligence) | 4/4 |
 | [Phase 6 — Tactical intelligence](#phase-6--tactical-intelligence) | 4/4 |
-| [Phase 7 — Secure real-world team management](#phase-7--secure-real-world-team-management) | 2/4 |
+| [Phase 7 — Secure real-world team management](#phase-7--secure-real-world-team-management) | 3/4 |
 | [Phase 8 — Native iOS application and sensors (iOS only; no Android)](#phase-8--native-ios-application-and-sensors-ios-only-no-android) | 0/7 |
 | [Phase 9 — Reporting and athlete development](#phase-9--reporting-and-athlete-development) | 0/3 |
 | [Phase 10 — Affordable self-hosting](#phase-10--affordable-self-hosting) | 0/4 |
@@ -147,8 +147,8 @@
 |---|---|---|---|
 | ✅ | **P07-M01** — Organizations and security | Approved and completed | Owner, 2026-12-12 |
 | ✅ | **P07-M02** — Teams and sessions | Approved and completed | Owner, 2026-12-12 |
-| 🟡 | **P07-M03** — Field configuration | Awaiting owner approval | Authorized by owner, 2026-12-12 |
-| ⬜ | **P07-M04** — Secure enrollment | Not started | — |
+| ✅ | **P07-M03** — Field configuration | Approved and completed | Owner, 2026-12-13 |
+| 🔵 | **P07-M04** — Secure enrollment | In progress | Authorized by owner, 2026-12-13 |
 
 <details><summary>Requirements</summary>
 
@@ -313,4 +313,4 @@
 
 
 ---
-_Generated from the repository (`claude/dreamy-brahmagupta-i1q8do`). Source of truth: [ROADMAP.md](https://github.com/ba5eem/kinetics/blob/claude/dreamy-brahmagupta-i1q8do/ROADMAP.md) · [NEXT.md](https://github.com/ba5eem/kinetics/blob/claude/dreamy-brahmagupta-i1q8do/NEXT.md) · [DECISIONS.md](https://github.com/ba5eem/kinetics/blob/claude/dreamy-brahmagupta-i1q8do/DECISIONS.md). Status as of 2026-12-12._
+_Generated from the repository (`claude/dreamy-brahmagupta-i1q8do`). Source of truth: [ROADMAP.md](https://github.com/ba5eem/kinetics/blob/claude/dreamy-brahmagupta-i1q8do/ROADMAP.md) · [NEXT.md](https://github.com/ba5eem/kinetics/blob/claude/dreamy-brahmagupta-i1q8do/NEXT.md) · [DECISIONS.md](https://github.com/ba5eem/kinetics/blob/claude/dreamy-brahmagupta-i1q8do/DECISIONS.md). Status as of 2026-12-13._
