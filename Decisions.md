@@ -50,7 +50,7 @@ Full text: [DECISIONS.md](https://github.com/ba5eem/kinetics/blob/claude/dreamy-
 | D-043 | P07-M03 venues, fields and GPS-to-field calibration | Accepted. Approved by the owner with P07-M03, 2026-12-13: "Approved, continue". Details: `docs/fields.md`, `docs/design/fields.md`. |
 | D-044 | P07-M04 secure enrollment: invitations, session codes, consent records, disclosures, expiring credentials | Accepted. Approved by the owner with P07-M04, 2026-12-13: "Approved, continue". Details: `docs/enrollment.md`, `docs/design/enrollment.md`. |
 | D-045 | P08-M01 iPhone app architecture: Swift core tested on Linux, When-In-Use background sessions, Secure Enclave device keys | Accepted. Approved by the owner with P08-M01, 2026-12-13: "Approved, continue". Details: `docs/ios/architecture.md`; platform facts with sources: `docs/ios/research.md` (checked 2026-12-13). |
-| D-046 | P08-M02 iPhone athlete app design: three concepts (direction pending) | Proposed. Awaiting the owner's choice of direction; no production iOS UI is built before design approval. Details: `docs/design/athlete-app-concepts.md`; research with 44 sources checked 2026-12-13: `docs/ios/athlete-design-research.md`. |
+| D-046 | P08-M02 iPhone athlete app design: guided steps with a pass card and a full-screen recording state | Proposed. **Direction chosen by the owner 2026-12-13: "Go with your recommendation, continue"** (A as the base, C's recording state, B's pass card). The refined design (`/athlete-app/refined`, `docs/design/athlete-app-concepts.md` §7) awaits explicit design approval; no production iOS UI before it. Details: `docs/design/athlete-app-concepts.md`; research with 44 sources checked 2026-12-13: `docs/ios/athlete-design-research.md`. |
 
 
 ---
