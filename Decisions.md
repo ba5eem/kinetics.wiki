@@ -48,6 +48,7 @@ Full text: [DECISIONS.md](https://github.com/ba5eem/kinetics/blob/claude/dreamy-
 | D-041 | P07-M01 organizations, accounts, roles, device credentials and audit | Accepted. Approved by the owner with P07-M01, 2026-12-12: "Approved. Continue". Details: `docs/security.md`, `docs/privacy-law.md`, `docs/design/accounts.md`. |
 | D-042 | P07-M02 teams, seasons, rosters and session records | Accepted. Approved by the owner with P07-M02, 2026-12-12: "Approved. Continue". Details: `docs/teams.md`, `docs/design/teams.md`. |
 | D-043 | P07-M03 venues, fields and GPS-to-field calibration | Accepted. Approved by the owner with P07-M03, 2026-12-13: "Approved, continue". Details: `docs/fields.md`, `docs/design/fields.md`. |
+| D-044 | P07-M04 secure enrollment: invitations, session codes, consent records, disclosures, expiring credentials | Proposed, awaiting owner approval with P07-M04. Details: `docs/enrollment.md`, `docs/design/enrollment.md`. |
 
 
 ---

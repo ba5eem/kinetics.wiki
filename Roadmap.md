@@ -148,7 +148,7 @@
 | ✅ | **P07-M01** — Organizations and security | Approved and completed | Owner, 2026-12-12 |
 | ✅ | **P07-M02** — Teams and sessions | Approved and completed | Owner, 2026-12-12 |
 | ✅ | **P07-M03** — Field configuration | Approved and completed | Owner, 2026-12-13 |
-| 🔵 | **P07-M04** — Secure enrollment | In progress | Authorized by owner, 2026-12-13 |
+| 🟡 | **P07-M04** — Secure enrollment | Awaiting owner approval | Authorized by owner, 2026-12-13 |
 
 <details><summary>Requirements</summary>
 

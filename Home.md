@@ -10,7 +10,7 @@ Initial focus: American high school football. The architecture is designed to su
 | | |
 |---|---|
 | Milestones completed | **27 of 61** |
-| Current milestone | 🔵 **P07-M04 — Secure enrollment**: In progress |
+| Current milestone | 🟡 **P07-M04 — Secure enrollment**: Awaiting owner approval |
 | Next milestone | ⬜ P08-M01 — iOS architecture (needs owner authorization) |
 | Last updated | 2026-12-13 |
 
