@@ -9,8 +9,8 @@ Initial focus: American high school football. The architecture is designed to su
 
 | | |
 |---|---|
-| Milestones completed | **34 of 61** |
-| Current milestone | 🟡 **P08-M07 — Apple Watch integration**: Awaiting owner approval |
+| Milestones completed | **35 of 61** |
+| Current milestone | none |
 | Next milestone | ⬜ P09-M01 — Session reports (needs owner authorization) |
 | Last updated | 2026-12-13 |
 

@@ -13,7 +13,7 @@
 | [Phase 5 — Sports performance intelligence](#phase-5--sports-performance-intelligence) | 4/4 |
 | [Phase 6 — Tactical intelligence](#phase-6--tactical-intelligence) | 4/4 |
 | [Phase 7 — Secure real-world team management](#phase-7--secure-real-world-team-management) | 4/4 |
-| [Phase 8 — Native iOS application and sensors (iOS only; no Android)](#phase-8--native-ios-application-and-sensors-ios-only-no-android) | 6/7 |
+| [Phase 8 — Native iOS application and sensors (iOS only; no Android)](#phase-8--native-ios-application-and-sensors-ios-only-no-android) | 7/7 |
 | [Phase 9 — Reporting and athlete development](#phase-9--reporting-and-athlete-development) | 0/3 |
 | [Phase 10 — Affordable self-hosting](#phase-10--affordable-self-hosting) | 0/4 |
 | [Phase 11 — Public website and flagship demonstration](#phase-11--public-website-and-flagship-demonstration) | 0/5 |
@@ -169,7 +169,7 @@
 | ✅ | **P08-M04** — Offline synchronization | Approved and completed | Owner, 2026-12-13 |
 | ✅ | **P08-M05** — Bluetooth sensor integration | Approved and completed | Owner, 2026-12-13 |
 | ✅ | **P08-M06** — Affordable hardware research | Approved and completed | Owner, 2026-12-13 |
-| 🟡 | **P08-M07** — Apple Watch integration | Awaiting owner approval | Authorized by owner, 2026-12-13 |
+| ✅ | **P08-M07** — Apple Watch integration | Approved and completed | Owner, 2026-12-13 |
 
 <details><summary>Requirements</summary>
 
@@ -179,7 +179,7 @@
 - **P08-M04 — Offline synchronization:** Persistent local recording, data protection, batched uploads, retry logic, duplicate prevention, synchronization progress, storage limits, recovery after interruption.
 - **P08-M05 — Bluetooth sensor integration:** Prioritize documented Bluetooth GATT Heart Rate Service. Device discovery, connection, capability detection, live readings, reconnection, battery information where supported.
 - **P08-M06 — Affordable hardware research:** Research specific inexpensive sensors (Amazon and other accessible retailers). Document manufacturer and model; approximate price and date checked; protocol; measurements; sampling capabilities; live access; phone/gateway requirements; accuracy limitations; safety restrictions; verification status. Classify as physically verified, simulator tested, documented candidate, experimental, unsupported or unknown. No purchases without approval. No affiliate links.
-- **P08-M07 — Apple Watch integration:** Research watchOS, HealthKit, WatchConnectivity and supported live sensor capabilities. Distinguish historical health access from live telemetry. Implement supported integrations where tools and hardware permit. Clearly identify unverified functionality. No Wear OS or Android.
+- **P08-M07 — Apple Watch integration:** treat each finding as a hypothesis (CLAUDE.md "Audits"): reproduce or confirm from the code, classify, fix, add a regression test where testable, and record the resolution. Findings not reproduced are recorded with the reason, not silently closed. Highs first. Existing tests, Docker and CI stay green.
 
 </details>
 
