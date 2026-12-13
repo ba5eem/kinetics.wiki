@@ -55,6 +55,7 @@ Full text: [DECISIONS.md](https://github.com/ba5eem/kinetics/blob/claude/dreamy-
 | D-048 | P08-M04 offline synchronization: a journal file on the phone, recovery after the app is ended, and late upload of readings measured before a session ended | Accepted. Approved by the owner with P08-M04, 2026-12-13: "Approved, continue". Details: `docs/ios/architecture.md` §14, `ios/KineticsAthlete/README.md`. |
 | D-049 | P08-M05 heart-rate straps: the standard Heart Rate Service, rules in KineticsCore, a simulated strap for the Simulator | Accepted. Approved by the owner with P08-M05, 2026-12-13: "Approved. Continue". Sources: `docs/ios/bluetooth-research.md` (checked 2026-12-13). Details: `docs/ios/architecture.md` §15. |
 | D-050 | P08-M06 affordable hardware: standard Bluetooth heart-rate sensors first; no team-pod integrations; no purchases yet | Accepted. Approved by the owner with P08-M06, 2026-12-13: "Approved. Continue". The strap purchase was not separately approved. Details and sources: `docs/hardware.md` (checked 2026-12-13). |
+| D-051 | P08-M07 Apple Watch: a watch workout mirrored to the iPhone, rules in KineticsCore, strap preferred | Proposed (awaiting owner approval with P08-M07). Sources: `docs/ios/watch-research.md` (checked 2026-12-13). Details: `docs/ios/architecture.md` §16. |
 
 
 ---
