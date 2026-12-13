@@ -49,7 +49,7 @@ Full text: [DECISIONS.md](https://github.com/ba5eem/kinetics/blob/claude/dreamy-
 | D-042 | P07-M02 teams, seasons, rosters and session records | Accepted. Approved by the owner with P07-M02, 2026-12-12: "Approved. Continue". Details: `docs/teams.md`, `docs/design/teams.md`. |
 | D-043 | P07-M03 venues, fields and GPS-to-field calibration | Accepted. Approved by the owner with P07-M03, 2026-12-13: "Approved, continue". Details: `docs/fields.md`, `docs/design/fields.md`. |
 | D-044 | P07-M04 secure enrollment: invitations, session codes, consent records, disclosures, expiring credentials | Accepted. Approved by the owner with P07-M04, 2026-12-13: "Approved, continue". Details: `docs/enrollment.md`, `docs/design/enrollment.md`. |
-| D-045 | P08-M01 iPhone app architecture: Swift core tested on Linux, When-In-Use background sessions, Secure Enclave device keys | Proposed, awaiting owner approval with P08-M01. Details: `docs/ios/architecture.md`; platform facts with sources: `docs/ios/research.md` (checked 2026-12-13). |
+| D-045 | P08-M01 iPhone app architecture: Swift core tested on Linux, When-In-Use background sessions, Secure Enclave device keys | Accepted. Approved by the owner with P08-M01, 2026-12-13: "Approved, continue". Details: `docs/ios/architecture.md`; platform facts with sources: `docs/ios/research.md` (checked 2026-12-13). |
 
 
 ---

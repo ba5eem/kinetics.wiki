@@ -9,9 +9,9 @@ Initial focus: American high school football. The architecture is designed to su
 
 | | |
 |---|---|
-| Milestones completed | **28 of 61** |
-| Current milestone | 🟡 **P08-M01 — iOS architecture**: Awaiting owner approval |
-| Next milestone | ⬜ P08-M02 — iOS application design (needs owner authorization) |
+| Milestones completed | **29 of 61** |
+| Current milestone | 🔵 **P08-M02 — iOS application design**: In progress |
+| Next milestone | ⬜ P08-M03 — Native telemetry recording (needs owner authorization) |
 | Last updated | 2026-12-13 |
 
 Every milestone ends with a report and waits for the owner's explicit approval before the next one starts.

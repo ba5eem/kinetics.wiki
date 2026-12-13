@@ -13,7 +13,7 @@
 | [Phase 5 — Sports performance intelligence](#phase-5--sports-performance-intelligence) | 4/4 |
 | [Phase 6 — Tactical intelligence](#phase-6--tactical-intelligence) | 4/4 |
 | [Phase 7 — Secure real-world team management](#phase-7--secure-real-world-team-management) | 4/4 |
-| [Phase 8 — Native iOS application and sensors (iOS only; no Android)](#phase-8--native-ios-application-and-sensors-ios-only-no-android) | 0/7 |
+| [Phase 8 — Native iOS application and sensors (iOS only; no Android)](#phase-8--native-ios-application-and-sensors-ios-only-no-android) | 1/7 |
 | [Phase 9 — Reporting and athlete development](#phase-9--reporting-and-athlete-development) | 0/3 |
 | [Phase 10 — Affordable self-hosting](#phase-10--affordable-self-hosting) | 0/4 |
 | [Phase 11 — Public website and flagship demonstration](#phase-11--public-website-and-flagship-demonstration) | 0/5 |
@@ -163,8 +163,8 @@
 
 | | Milestone | Status | Owner approval |
 |---|---|---|---|
-| 🟡 | **P08-M01** — iOS architecture | Awaiting owner approval | Authorized by owner, 2026-12-13 |
-| ⬜ | **P08-M02** — iOS application design | Not started | — |
+| ✅ | **P08-M01** — iOS architecture | Approved and completed | Owner, 2026-12-13 |
+| 🔵 | **P08-M02** — iOS application design | In progress | Authorized by owner, 2026-12-13 |
 | ⬜ | **P08-M03** — Native telemetry recording | Not started | — |
 | ⬜ | **P08-M04** — Offline synchronization | Not started | — |
 | ⬜ | **P08-M05** — Bluetooth sensor integration | Not started | — |
