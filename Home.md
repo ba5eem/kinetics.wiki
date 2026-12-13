@@ -9,9 +9,9 @@ Initial focus: American high school football. The architecture is designed to su
 
 | | |
 |---|---|
-| Milestones completed | **30 of 61** |
-| Current milestone | 🟡 **P08-M03 — Native telemetry recording**: Awaiting owner approval |
-| Next milestone | ⬜ P08-M04 — Offline synchronization (needs owner authorization) |
+| Milestones completed | **31 of 61** |
+| Current milestone | 🔵 **P08-M04 — Offline synchronization**: In progress |
+| Next milestone | ⬜ P08-M05 — Bluetooth sensor integration (needs owner authorization) |
 | Last updated | 2026-12-13 |
 
 Every milestone ends with a report and waits for the owner's explicit approval before the next one starts.
