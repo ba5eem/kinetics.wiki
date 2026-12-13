@@ -167,7 +167,7 @@
 | ✅ | **P08-M02** — iOS application design | Approved and completed | Owner, 2026-12-13 |
 | ✅ | **P08-M03** — Native telemetry recording | Approved and completed | Owner, 2026-12-13 |
 | ✅ | **P08-M04** — Offline synchronization | Approved and completed | Owner, 2026-12-13 |
-| 🔵 | **P08-M05** — Bluetooth sensor integration | In progress | Authorized by owner, 2026-12-13 |
+| 🟡 | **P08-M05** — Bluetooth sensor integration | Awaiting owner approval | Authorized by owner, 2026-12-13 |
 | ⬜ | **P08-M06** — Affordable hardware research | Not started | — |
 | ⬜ | **P08-M07** — Apple Watch integration | Not started | — |
 
