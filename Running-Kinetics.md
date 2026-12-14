@@ -18,10 +18,10 @@ docker compose run --rm simulator
 
 Open the "Watch live" link it prints. Ports are published on 127.0.0.1 only: the app has no login until the security phase (P07), so it is **not for real athlete data** yet.
 
-Development without Docker, and the tests: see the [README](https://github.com/ba5eem/kinetics/blob/claude/dreamy-brahmagupta-i1q8do/README.md).
+Development without Docker, and the tests: see the [README](https://github.com/ba5eem/kinetics/blob/main/README.md).
 
-![Walking skeleton](https://github.com/ba5eem/kinetics/raw/claude/dreamy-brahmagupta-i1q8do/docs/screenshots/p01-m01-live.png)
+![Walking skeleton](https://github.com/ba5eem/kinetics/raw/main/docs/screenshots/p01-m01-live.png)
 
 
 ---
-_Generated from the repository (`claude/dreamy-brahmagupta-i1q8do`). Source of truth: [ROADMAP.md](https://github.com/ba5eem/kinetics/blob/claude/dreamy-brahmagupta-i1q8do/ROADMAP.md) · [NEXT.md](https://github.com/ba5eem/kinetics/blob/claude/dreamy-brahmagupta-i1q8do/NEXT.md) · [DECISIONS.md](https://github.com/ba5eem/kinetics/blob/claude/dreamy-brahmagupta-i1q8do/DECISIONS.md). Status as of 2026-12-13._
+_Generated from the repository (`main`). Source of truth: [ROADMAP.md](https://github.com/ba5eem/kinetics/blob/main/ROADMAP.md) · [NEXT.md](https://github.com/ba5eem/kinetics/blob/main/NEXT.md) · [DECISIONS.md](https://github.com/ba5eem/kinetics/blob/main/DECISIONS.md). Status as of 2026-12-13._
