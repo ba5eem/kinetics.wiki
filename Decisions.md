@@ -56,7 +56,7 @@ Full text: [DECISIONS.md](https://github.com/ba5eem/kinetics/blob/main/DECISIONS
 | D-049 | P08-M05 heart-rate straps: the standard Heart Rate Service, rules in KineticsCore, a simulated strap for the Simulator | Accepted. Approved by the owner with P08-M05, 2026-12-13: "Approved. Continue". Sources: `docs/ios/bluetooth-research.md` (checked 2026-12-13). Details: `docs/ios/architecture.md` §15. |
 | D-050 | P08-M06 affordable hardware: standard Bluetooth heart-rate sensors first; no team-pod integrations; no purchases yet | Accepted. Approved by the owner with P08-M06, 2026-12-13: "Approved. Continue". The strap purchase was not separately approved. Details and sources: `docs/hardware.md` (checked 2026-12-13). |
 | D-051 | P08-M07 Apple Watch: a watch workout mirrored to the iPhone, rules in KineticsCore, strap preferred | Accepted. Approved by the owner with P08-M07, 2026-12-13: "Approved. Start with the issues, resolve them all." Sources: `docs/ios/watch-research.md` (checked 2026-12-13). Details: `docs/ios/architecture.md` §16. |
-| D-052 | P08-R01 audit remediation: concurrency, integrity, security, iOS lifecycle and verification decisions | Proposed (awaiting owner approval with P08-R01). Details: `docs/audit/remediation.md`, `docs/audit/lead-notes.md`, `docs/audit/batches/*.md`. |
+| D-052 | P08-R01 audit remediation: concurrency, integrity, security, iOS lifecycle and verification decisions | Accepted. Approved by the owner with P08-R01, 2026-12-15: "approved. close all resolved issues and merge pr's". Details: `docs/audit/remediation.md`, `docs/audit/lead-notes.md`, `docs/audit/batches/*.md`. |
 
 
 ---
