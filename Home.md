@@ -12,7 +12,7 @@ Initial focus: American high school football. The architecture is designed to su
 | Milestones completed | **35 of 61** |
 | Current milestone | none |
 | Next milestone | ⬜ P09-M01 — Session reports (needs owner authorization) |
-| Last updated | 2026-12-13 |
+| Last updated | 2026-12-15 |
 
 Every milestone ends with a report and waits for the owner's explicit approval before the next one starts.
 
@@ -34,4 +34,4 @@ Every milestone ends with a report and waits for the owner's explicit approval b
 
 
 ---
-_Generated from the repository (`main`). Source of truth: [ROADMAP.md](https://github.com/ba5eem/kinetics/blob/main/ROADMAP.md) · [NEXT.md](https://github.com/ba5eem/kinetics/blob/main/NEXT.md) · [DECISIONS.md](https://github.com/ba5eem/kinetics/blob/main/DECISIONS.md). Status as of 2026-12-13._
+_Generated from the repository (`main`). Source of truth: [ROADMAP.md](https://github.com/ba5eem/kinetics/blob/main/ROADMAP.md) · [NEXT.md](https://github.com/ba5eem/kinetics/blob/main/NEXT.md) · [DECISIONS.md](https://github.com/ba5eem/kinetics/blob/main/DECISIONS.md). Status as of 2026-12-15._

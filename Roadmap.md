@@ -313,4 +313,4 @@
 
 
 ---
-_Generated from the repository (`main`). Source of truth: [ROADMAP.md](https://github.com/ba5eem/kinetics/blob/main/ROADMAP.md) · [NEXT.md](https://github.com/ba5eem/kinetics/blob/main/NEXT.md) · [DECISIONS.md](https://github.com/ba5eem/kinetics/blob/main/DECISIONS.md). Status as of 2026-12-13._
+_Generated from the repository (`main`). Source of truth: [ROADMAP.md](https://github.com/ba5eem/kinetics/blob/main/ROADMAP.md) · [NEXT.md](https://github.com/ba5eem/kinetics/blob/main/NEXT.md) · [DECISIONS.md](https://github.com/ba5eem/kinetics/blob/main/DECISIONS.md). Status as of 2026-12-15._
